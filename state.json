@@ -2,12 +2,12 @@
   "cycle_stops": {
     "ETH": {
       "stop": 2302.7945,
-      "candidate": 1379.6488387162017,
+      "candidate": 1380.2002851156096,
       "previous_stop": 2302.7945,
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.740752+00:00",
+      "checked_at": "2026-12-06T08:01:51.785626+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "SOL": {
@@ -17,7 +17,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.745746+00:00",
+      "checked_at": "2026-12-06T08:01:51.789035+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "XRP": {
@@ -27,7 +27,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.750563+00:00",
+      "checked_at": "2026-12-06T08:01:51.792353+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "ADA": {
@@ -37,7 +37,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.759973+00:00",
+      "checked_at": "2026-12-06T08:01:51.798720+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "DOGE": {
@@ -47,7 +47,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.764729+00:00",
+      "checked_at": "2026-12-06T08:01:51.801959+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "LINK": {
@@ -57,7 +57,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.774010+00:00",
+      "checked_at": "2026-12-06T08:01:51.808294+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "ARB": {
@@ -67,7 +67,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.783260+00:00",
+      "checked_at": "2026-12-06T08:01:51.814619+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "OP": {
@@ -77,7 +77,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.787960+00:00",
+      "checked_at": "2026-12-06T08:01:51.817882+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "SUI": {
@@ -87,17 +87,17 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.792741+00:00",
+      "checked_at": "2026-12-06T08:01:51.821140+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "APT": {
       "stop": 0.76398,
-      "candidate": 0.43741264219200593,
+      "candidate": 0.43820316048829,
       "previous_stop": 0.76398,
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.797458+00:00",
+      "checked_at": "2026-12-06T08:01:51.824401+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "INJ": {
@@ -107,7 +107,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.802257+00:00",
+      "checked_at": "2026-12-06T08:01:51.827652+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "TAO": {
@@ -117,7 +117,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.811596+00:00",
+      "checked_at": "2026-12-06T08:01:51.834075+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "ONDO": {
@@ -127,17 +127,17 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.825550+00:00",
+      "checked_at": "2026-12-06T08:01:51.843636+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "1INCH": {
       "stop": 0.08789,
-      "candidate": 0.05910822461157366,
+      "candidate": 0.059120202161517366,
       "previous_stop": 0.08789,
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.834913+00:00",
+      "checked_at": "2026-12-06T08:01:51.850079+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "AERO": {
@@ -147,7 +147,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.839723+00:00",
+      "checked_at": "2026-12-06T08:01:51.853334+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "ARKM": {
@@ -157,7 +157,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.844379+00:00",
+      "checked_at": "2026-12-06T08:01:51.856470+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "ATOM": {
@@ -167,17 +167,17 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.849281+00:00",
+      "checked_at": "2026-12-06T08:01:51.859713+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "AUCTION": {
       "stop": 3.3082,
-      "candidate": 2.8671452620513542,
+      "candidate": 2.867863915047976,
       "previous_stop": 3.3082,
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.854095+00:00",
+      "checked_at": "2026-12-06T08:01:51.863093+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "BONK": {
@@ -187,7 +187,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.858903+00:00",
+      "checked_at": "2026-12-06T08:01:51.866401+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "CRV": {
@@ -197,7 +197,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.865130+00:00",
+      "checked_at": "2026-12-06T08:01:51.870718+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "DOT": {
@@ -207,7 +207,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.870137+00:00",
+      "checked_at": "2026-12-06T08:01:51.874015+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "FET": {
@@ -217,7 +217,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.874958+00:00",
+      "checked_at": "2026-12-06T08:01:51.877322+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "FIL": {
@@ -227,17 +227,17 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.879753+00:00",
+      "checked_at": "2026-12-06T08:01:51.880581+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "JASMY": {
       "stop": 0.0046155,
-      "candidate": 0.003125319294504166,
+      "candidate": 0.003126517049498536,
       "previous_stop": 0.0046155,
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.884507+00:00",
+      "checked_at": "2026-12-06T08:01:51.883819+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "MANA": {
@@ -247,7 +247,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.889281+00:00",
+      "checked_at": "2026-12-06T08:01:51.887058+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "OCEAN": {
@@ -257,7 +257,7 @@
       "status": "UNCHANGED",
       "breached": false,
       "week": "2024-07-01 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.894069+00:00",
+      "checked_at": "2026-12-06T08:01:51.890341+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "PEPE": {
@@ -267,7 +267,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.898835+00:00",
+      "checked_at": "2026-12-06T08:01:51.893609+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "POL": {
@@ -277,7 +277,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.903589+00:00",
+      "checked_at": "2026-12-06T08:01:51.896867+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "PYR": {
@@ -287,7 +287,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-08-17 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.908361+00:00",
+      "checked_at": "2026-12-06T08:01:51.900118+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "RNDR": {
@@ -297,17 +297,17 @@
       "status": "UNCHANGED",
       "breached": false,
       "week": "2024-07-22 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.913243+00:00",
+      "checked_at": "2026-12-06T08:01:51.903394+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "ROSE": {
       "stop": 0.007505499999999999,
-      "candidate": 0.004309980431508446,
+      "candidate": 0.004327467654426245,
       "previous_stop": 0.007505499999999999,
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.918117+00:00",
+      "checked_at": "2026-12-06T08:01:51.906755+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "SAND": {
@@ -317,7 +317,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.922908+00:00",
+      "checked_at": "2026-12-06T08:01:51.910044+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "SPELL": {
@@ -327,7 +327,7 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.927881+00:00",
+      "checked_at": "2026-12-06T08:01:51.913348+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     },
     "STX": {
@@ -337,16 +337,15 @@
       "status": "BREACHED \u2014 REVIEW / NO ADD",
       "breached": true,
       "week": "2026-11-23 00:00:00+00:00",
-      "checked_at": "2026-12-05T08:17:51.932692+00:00",
+      "checked_at": "2026-12-06T08:01:51.916610+00:00",
       "method": "Weekly structure with a 15% maximum price-risk cap; advisory"
     }
   },
   "cash_deployment": {},
   "model_version": "closed-candle-v1",
-  "risk_score": 30.9,
+  "risk_score": 37.1,
   "exit_risk": 41.5,
   "exit_risk_history": [
-    66.6,
     59.5,
     58.7,
     46.6,
@@ -365,6 +364,7 @@
     42.9,
     50.4,
     41.5,
+    41.5,
     41.5
   ],
   "exit_risk_components": {
@@ -375,33 +375,33 @@
     "Capital concentration": 45
   },
   "exit_risk_metrics": {
-    "median_rel7": 2.73,
-    "median_rel30": 2.9,
-    "rel_breadth7": 75.6,
-    "rel_breadth30": 61.0,
+    "median_rel7": 8.16,
+    "median_rel30": 6.3,
+    "rel_breadth7": 92.7,
+    "rel_breadth30": 75.6,
     "breadth20": 2.4,
     "breadth50": 0.0,
-    "breadth_change7": 0.0,
-    "ethbtc_7d": 12.0,
-    "btc_7d": -24.07,
-    "btc_drawdown30": -40.2,
+    "breadth_change7": 2.4,
+    "ethbtc_7d": 11.28,
+    "btc_7d": -27.44,
+    "btc_drawdown30": -43.22,
     "extended_pct": 0.0,
     "failed_high_pct": 0.0,
     "weekly_red_pct": 70.7,
-    "concentration": 77.84,
-    "stable_btc_ratio": 0.3154
+    "concentration": 77.54,
+    "stable_btc_ratio": 0.3231
   },
   "exit_policy_call": "HOLD \u2014 DO NOT CHASE",
   "exit_state_persisted": false,
   "dominance": {
-    "btc_d": 53.395,
-    "eth_d": 10.17,
-    "usdt_d": 10.199,
-    "usdc_d": 4.072,
-    "stable_d": 16.84,
-    "concentration": 77.836,
-    "stable_btc_ratio": 0.31538,
-    "alt_ex_stable_btc": 0.367
+    "btc_d": 52.843,
+    "eth_d": 10.225,
+    "usdt_d": 10.351,
+    "usdc_d": 4.125,
+    "stable_d": 17.075,
+    "concentration": 77.544,
+    "stable_btc_ratio": 0.32314,
+    "alt_ex_stable_btc": 0.3758
   },
   "signals": {
     "ETH": "NO SIGNAL",
@@ -412,7 +412,7 @@
     "DOGE": "NO SIGNAL",
     "AVAX": "NO SIGNAL",
     "LINK": "NO SIGNAL",
-    "NEAR": "NO SIGNAL",
+    "NEAR": "WATCH",
     "ARB": "NO SIGNAL",
     "OP": "NO SIGNAL",
     "SUI": "NO SIGNAL",
